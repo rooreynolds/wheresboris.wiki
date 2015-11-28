@@ -1,1 +1,1 @@
-Welcome to the wheresboris wiki!
+So far, just the [backlog](https://github.com/rooreynolds/wheresboris/wiki/Backlog)
