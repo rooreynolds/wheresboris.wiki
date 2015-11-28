@@ -1,0 +1,2 @@
+* via [@KeithEmmerson](http://twitter.com/@KeithEmmerson), a [request](https://twitter.com/KeithEmmerson/status/670613556421926915) for a similar app that shows how many of him there are
+    - notes: might be a new direction for the product. Perhaps 'Boris Count' or similar should be a parallel project rather than diluting this one? Worth considering though
